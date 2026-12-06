@@ -80,14 +80,16 @@ nav ul a{color:var(--dim)} nav ul a:hover{color:var(--paper)}
 .count{font:400 .7rem var(--display);letter-spacing:.25em;text-transform:uppercase;color:var(--dim);margin-bottom:18px}
 .count b{color:var(--paper);font-weight:400}
 
-/* next */
-.next{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink2);padding-block:72px}
-.next .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
-@media(max-width:860px){.next .row{grid-template-columns:1fr;gap:34px}}
-.next h2{margin:14px 0 10px}
-.next .date{font:400 .8rem var(--display);letter-spacing:.25em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
-.next p{color:#c6c5c0;max-width:46ch;margin-bottom:22px}
-.next .then h2{color:var(--dim)}
+/* next: slim band */
+.next{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink2)}
+.next .w{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;padding-block:18px}
+.next img{width:64px;height:64px;object-fit:cover}
+.next .what{flex:1 1 280px;min-width:0}
+.next .what b{display:block;font:700 .95rem var(--display);letter-spacing:.1em;text-transform:uppercase;margin-top:6px}
+.next .what span.d{display:block;color:var(--dim);font-size:.9rem;margin-top:2px}
+.next .what span.d em{font-style:normal;color:var(--blue)}
+.next .btn{padding:12px 18px}
+@media(max-width:700px){.next img{width:52px;height:52px}}
 
 /* origin */
 .origin{background:var(--ink2)}
@@ -105,8 +107,9 @@ nav ul a{color:var(--dim)} nav ul a:hover{color:var(--paper)}
 .strip .txt{background:linear-gradient(160deg,#1a1d26,#0b0c10);aspect-ratio:4/5;display:flex;align-items:flex-end;padding:20px;font:400 .95rem/1.5 var(--body);color:#c6c5c0;border:1px solid var(--line)}
 
 /* releases */
-.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .grid a img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .3s}
 .grid a:hover img{transform:translateY(-4px)}
 .grid b{display:block;font-weight:400;margin-top:12px}
@@ -174,21 +177,11 @@ footer small{color:var(--dim);font-size:.78rem}
   </div></div>
 </header>
 
-<section id="next" class="next"><div class="w row">
-  <div>
-    <img class="mircover" src="img/rel/make-it-real.jpg" alt="Make It Real cover" width="800" height="800" loading="lazy" style="width:min(100%,260px);height:auto;margin-bottom:22px"><span class="label" style="display:block">Next single</span>
-    <h2>Make It Real</h2>
-    <div class="date" id="mir">Friday 18 December 2026</div>
-    <p>Electro house with a French touch. Follow K-Attivo on Spotify and it lands in your Release Radar on the day.</p>
-    <div class="btns"><a class="btn solid" href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener">Follow on Spotify</a></div>
-  </div>
-  <div class="then">
-    <span class="label">Then</span>
-    <h2>Kappa Audio Disco</h2>
-    <div class="date">22 January 2027</div>
-    <p>An instrumental for the dance floor, 119 BPM.</p>
-  </div>
-</div></section>
+<aside id="next" class="next"><div class="w">
+  <img src="img/rel/make-it-real.jpg" alt="Make It Real cover" width="64" height="64">
+  <div class="what"><span class="label">Next single</span><b>Make It Real</b><span class="d"><em id="mir">Friday 18 December 2026</em> · then Kappa Audio Disco, 22 January 2027</span></div>
+  <a class="btn" href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener">Follow on Spotify</a>
+</div></aside>
 
 <section id="listen"><div class="w listen">
   <img class="cover" src="img/elektromusique-ep.webp" alt="ELEKTROMUSIQUE EP cover" width="1000" height="1000">
@@ -235,12 +228,13 @@ footer small{color:var(--dim);font-size:.78rem}
   <div class="head"><h2>Releases</h2><a class="label" href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener">All on Spotify →</a></div>
   <div class="grid">
     <a href="https://open.spotify.com/album/7kuskVF6VaF9g3CuwsIuQJ" target="_blank" rel="noopener"><img src="img/rel/elektromusique.jpg" alt="ELEKTROMUSIQUE EP" loading="lazy"><b>Elektromusique</b><span>EP · 2026</span></a>
+    <a href="https://open.spotify.com/album/1E8EtMiYBeCvlejXZArMnm" target="_blank" rel="noopener"><img src="img/rel/once-upon-a-time.jpg" alt="Once Upon a Time cover" loading="lazy"><b>Once Upon a Time</b><span>Single · 2026</span></a>
     <a href="https://open.spotify.com/intl-it/album/0nFigatco0S867KQO0R3rw" target="_blank" rel="noopener"><img src="img/rel/sunrise.jpg" alt="Sunrise cover" loading="lazy"><b>Sunrise</b><span>with Jazzy Trax · 2026</span></a>
     <a href="https://youtu.be/Y6bjJ7N9uzA" target="_blank" rel="noopener"><img src="img/rel/neon-ganesha.jpg" alt="Neon Ganesha cover" loading="lazy"><b>Neon Ganesha</b><span>with Jazzy Trax · 2026</span></a>
     <a href="https://youtu.be/ywFq2icpxKI" target="_blank" rel="noopener"><img src="img/rel/the-loop.jpg" alt="The Loop cover" loading="lazy"><b>The Loop</b><span>with Jazzy Trax · 2026</span></a>
     <a href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener"><img src="img/rel/battito.jpg" alt="Battito cover" loading="lazy"><b>Battito</b><span>with Jazzy Trax · 2026</span></a>
   </div>
-  <p class="archive">Also: <b>Once Upon a Time</b> (2026) · <b>The President</b> feat. Maurizio Franchi, Moonklift Records (2020) · <b>Prologue</b>, UME Label (2015)</p>
+  <p class="archive">Also: <b>The President</b> feat. Maurizio Franchi, Moonklift Records (2020) · <b>Prologue</b>, UME Label (2015)</p>
 </div></section>
 
 <section id="video" style="padding-top:0"><div class="w">
@@ -297,7 +291,7 @@ footer small{color:var(--dim);font-size:.78rem}
   tick();
   var mi=document.getElementById('mir'),mr=new Date('2026-12-18T00:00:00+01:00').getTime();
   (function mt(){var t=mr-Date.now();if(t<=0){mi.textContent='Out now';return}
-    var d=Math.ceil(t/864e5);mi.innerHTML='Friday 18 December 2026 · in '+d+(d===1?' day':' days');setTimeout(mt,3600000)})();
+    var d=Math.ceil(t/864e5);mi.textContent='Friday 18 December 2026 · in '+d+(d===1?' day':' days');setTimeout(mt,3600000)})();
   var cb=document.getElementById('copy');
   cb.addEventListener('click',function(){var el=document.getElementById('bio'),ok=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy bio'},1500)};
     if(navigator.clipboard){navigator.clipboard.writeText(el.value).then(ok,function(){el.select();document.execCommand('copy');ok()})}else{el.select();document.execCommand('copy');ok()}});
