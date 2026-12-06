@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>K-Attivo — ELEKTROMUSIQUE</title>
-<meta name="description" content="K-Attivo, DJ and producer from Turin. ELEKTROMUSIQUE EP — synthpop, synthwave, darkwave — out now on Krystal Records.">
+<title>K-Attivo — Electro &amp; synthpop from Turin | ELEKTROMUSIQUE EP</title>
+<meta name="description" content="K-Attivo, DJ and producer from Turin. New EP ELEKTROMUSIQUE is out now on Krystal Records. Next single: Make It Real, 18 December. Listen on Spotify.">
+<link rel="canonical" href="https://k-attivo.github.io/">
+<meta name="theme-color" content="#08090b">
 <meta property="og:title" content="K-Attivo — ELEKTROMUSIQUE EP">
-<meta property="og:description" content="In 2013 it was a radio show. Now it's an EP. Out now on Krystal Records.">
+<meta property="og:description" content="In 2013 it was a radio show. Now it's an EP. Out now on Krystal Records. Next: Make It Real, 18.12.">
 <meta property="og:image" content="https://k-attivo.github.io/img/og.jpg">
 <meta property="og:url" content="https://k-attivo.github.io/">
-<meta property="og:type" content="music.album">
+<meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://k-attivo.github.io/img/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"K-Attivo","url":"https://k-attivo.github.io/","image":"https://k-attivo.github.io/img/og.jpg","description":"DJ and producer from Turin, Italy. Electro and synthpop. EP ELEKTROMUSIQUE out now on Krystal Records.","genre":["Electronic","Synthpop","Electro house"],"foundingLocation":"Turin, Italy","sameAs":["https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4","https://www.instagram.com/kappa.attivo/","https://www.tiktok.com/@kappa.attivo","https://www.youtube.com/@K-Attivo","https://soundcloud.com/djk-attivo","https://www.facebook.com/djkattivo","https://x.com/ilkattivo"],"album":{"@type":"MusicAlbum","name":"ELEKTROMUSIQUE","datePublished":"2026-11-27","albumProductionType":"https://schema.org/EPRelease","url":"https://open.spotify.com/album/7kuskVF6VaF9g3CuwsIuQJ"}}</script>
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,6 +80,15 @@ nav ul a{color:var(--dim)} nav ul a:hover{color:var(--paper)}
 .count{font:400 .7rem var(--display);letter-spacing:.25em;text-transform:uppercase;color:var(--dim);margin-bottom:18px}
 .count b{color:var(--paper);font-weight:400}
 
+/* next */
+.next{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink2);padding-block:72px}
+.next .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:860px){.next .row{grid-template-columns:1fr;gap:34px}}
+.next h2{margin:14px 0 10px}
+.next .date{font:400 .8rem var(--display);letter-spacing:.25em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+.next p{color:#c6c5c0;max-width:46ch;margin-bottom:22px}
+.next .then h2{color:var(--dim)}
+
 /* origin */
 .origin{background:var(--ink2)}
 .origin .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end;margin-bottom:56px}
@@ -132,6 +145,7 @@ footer small{color:var(--dim);font-size:.78rem}
 <nav id="nav"><div class="w">
   <a class="mark" href="#top">K-ATTIVO</a>
   <ul>
+    <li><a href="#next">Next</a></li>
     <li><a href="#listen">EP</a></li>
     <li><a href="#origin">Story</a></li>
     <li class="x"><a href="#releases">Releases</a></li>
@@ -151,7 +165,7 @@ footer small{color:var(--dim);font-size:.78rem}
   <div class="over"><div class="w">
     <div class="word">K-ATTIVO</div>
     <div class="rel-line">
-      <span class="t">Elektromusique EP · <em>Out now</em></span>
+      <span class="t">Elektromusique EP · <em>Out now</em> · Next: Make It Real 18.12</span>
       <div class="btns">
         <a class="btn solid" href="https://open.spotify.com/album/7kuskVF6VaF9g3CuwsIuQJ" target="_blank" rel="noopener">Listen to the EP</a>
         <a class="btn" href="#listen">The EP</a>
@@ -159,6 +173,22 @@ footer small{color:var(--dim);font-size:.78rem}
     </div>
   </div></div>
 </header>
+
+<section id="next" class="next"><div class="w row">
+  <div>
+    <span class="label">Next single</span>
+    <h2>Make It Real</h2>
+    <div class="date" id="mir">Friday 18 December 2026</div>
+    <p>Electro house with a French touch. Follow K-Attivo on Spotify and it lands in your Release Radar on the day.</p>
+    <div class="btns"><a class="btn solid" href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener">Follow on Spotify</a></div>
+  </div>
+  <div class="then">
+    <span class="label">Then</span>
+    <h2>Kappa Audio Disco</h2>
+    <div class="date">22 January 2027</div>
+    <p>An instrumental for the dance floor, 119 BPM.</p>
+  </div>
+</div></section>
 
 <section id="listen"><div class="w listen">
   <img class="cover" src="img/elektromusique-ep.webp" alt="ELEKTROMUSIQUE EP cover" width="1000" height="1000">
@@ -237,7 +267,7 @@ footer small{color:var(--dim);font-size:.78rem}
       <button class="btn" type="button" id="copy">Copy bio</button>
       <a class="btn" href="img/elektromusique-ep-cover-3000.jpg" download>Download cover</a>
     </div>
-    <textarea id="bio" readonly aria-hidden="true" tabindex="-1">K-Attivo is an electronic producer and DJ from Turin, Italy. Classically trained on violin and piano as a child, he spent the 2010s in clubs and on the radio: in 2013 he created the radio show "Elektromusique"; in 2015 he released his first album, "Prologue", on UME Label. After ten years away from production, he came back in 2026 with "Battito", "The Loop", "Neon Ganesha" and "Sunrise" with Jazzy Trax, all on Krystal Records. His first EP takes the name of his old show: ELEKTROMUSIQUE (synthpop / synthwave / darkwave), out November 27, 2026.</textarea>
+    <textarea id="bio" readonly aria-hidden="true" tabindex="-1">K-Attivo is an electronic producer and DJ from Turin, Italy. Classically trained on violin and piano as a child, he spent the 2010s in clubs and on the radio: in 2013 he created the radio show "Elektromusique"; in 2015 he released his first album, "Prologue", on UME Label. After ten years away from production, he came back in 2026 with "Battito", "The Loop", "Neon Ganesha" and "Sunrise" with Jazzy Trax, all on Krystal Records. His first EP takes the name of his old show: ELEKTROMUSIQUE (synthpop / darkwave), out November 27, 2026.</textarea>
   </div>
 </div></section>
 
@@ -265,6 +295,9 @@ footer small{color:var(--dim);font-size:.78rem}
     if(t<=0){c.innerHTML='<b>Out now</b> on all stores';return}
     var d=Math.floor(t/864e5);c.innerHTML='Out <b>27.11.2026</b> · in '+d+(d===1?' day':' days');setTimeout(tick,3600000)}
   tick();
+  var mi=document.getElementById('mir'),mr=new Date('2026-12-18T00:00:00+01:00').getTime();
+  (function mt(){var t=mr-Date.now();if(t<=0){mi.textContent='Out now';return}
+    var d=Math.ceil(t/864e5);mi.innerHTML='Friday 18 December 2026 · in '+d+(d===1?' day':' days');setTimeout(mt,3600000)})();
   var cb=document.getElementById('copy');
   cb.addEventListener('click',function(){var el=document.getElementById('bio'),ok=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy bio'},1500)};
     if(navigator.clipboard){navigator.clipboard.writeText(el.value).then(ok,function(){el.select();document.execCommand('copy');ok()})}else{el.select();document.execCommand('copy');ok()}});
