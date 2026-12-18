@@ -18,11 +18,11 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Syncopate:wght@400;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 /* Layout: five EP worlds as one wall of loops, wide-set wordmark over it; everything after is quiet and dark. */
 :root{
-  --ink:#08090b; --ink2:#111318; --line:#22252c; --paper:#ecebe6; --dim:#8b8e98; --blue:#8fb2f2; --cu:#c88f68;
+  --ink:#08090b; --ink2:#111318; --line:#22252c; --paper:#ecebe6; --dim:#8b8e98; --blue:#8fb2f2; --cu:#c88f68; --moon:#eef0f5;
   --display:"Syncopate","Arial Black",sans-serif; --body:"Jost",system-ui,sans-serif;
   color-scheme:dark;
 }
@@ -52,11 +52,17 @@ nav ul a{color:var(--dim)} nav ul a:hover{color:var(--paper)}
 .sea img{width:100%;height:100%;object-fit:cover;object-position:34% 50%;filter:brightness(.85);animation:drift 40s ease-in-out infinite alternate;transform-origin:34% 30%}
 @keyframes drift{from{transform:scale(1)}to{transform:scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.sea img{animation:none}}
-.mir{display:block;width:clamp(120px,19vw,240px);margin-bottom:26px;box-shadow:0 18px 50px rgba(0,0,0,.6);transition:transform .4s}
-.mir:hover{transform:translateY(-4px)}
+.release{display:flex;align-items:flex-end;gap:clamp(20px,3.5vw,44px)}
+.mir{flex:0 0 auto;width:clamp(116px,17vw,220px);box-shadow:0 24px 60px rgba(3,6,18,.7)}
 .mir img{display:block;width:100%;height:auto}
-.hero .rel-line .t em{color:var(--cu)}
+.rt{min-width:0}
+.hero h1{font:500 clamp(2.5rem,7.4vw,6.6rem)/.95 "Cinzel",Georgia,serif;letter-spacing:.01em;color:var(--moon);text-wrap:balance;text-shadow:0 2px 30px rgba(3,6,18,.5)}
+.hero .by{margin-top:14px;font-size:clamp(1rem,1.6vw,1.2rem);color:#c9cedb}
+.hero .btns{margin-top:26px}
+.hero .btn{font:500 .95rem var(--body);letter-spacing:.02em;text-transform:none;padding:13px 22px;border-radius:2px}
+.hero .btn.solid{background:var(--moon);border-color:var(--moon);color:#0b1226}
 .hero .btn.solid:hover{background:var(--cu);border-color:var(--cu)}
+@media(max-width:640px){.release{flex-direction:column;align-items:flex-start}}
 /* hero: the wall (old) */
 .hero{position:relative;height:min(100svh,920px);min-height:560px;overflow:hidden;background:var(--ink)}
 .wall{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
@@ -169,14 +175,14 @@ footer small{color:var(--dim);font-size:.78rem}
 
 <header class="hero" id="top">
   <div class="sea" aria-hidden="true"><img src="img/mir-sky.jpg" alt="" width="2400" height="1029"></div>
-  <div class="over"><div class="w">
+  <div class="over"><div class="w release">
     <a class="mir" href="https://open.spotify.com/album/4339tZrolPE6sGLRC0LJ9b" target="_blank" rel="noopener"><img src="img/rel/make-it-real.jpg" alt="Make It Real cover" width="800" height="800"></a>
-    <div class="word">K-ATTIVO</div>
-    <div class="rel-line">
-      <span class="t">Make It Real · <em>Out now</em></span>
+    <div class="rt">
+      <h1>Make It Real</h1>
+      <p class="by">The new single by K-Attivo, out now.</p>
       <div class="btns">
         <a class="btn solid" href="https://open.spotify.com/album/4339tZrolPE6sGLRC0LJ9b" target="_blank" rel="noopener">Listen on Spotify</a>
-        <a class="btn" href="#listen">The EP</a>
+        <a class="btn" href="#listen">Hear the EP</a>
       </div>
     </div>
   </div></div>
