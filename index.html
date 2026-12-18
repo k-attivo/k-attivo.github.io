@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>K-Attivo — Electro &amp; synthpop from Turin | ELEKTROMUSIQUE EP</title>
+<title>K-Attivo — Make It Real, out now | Electro from Turin</title>
 <meta name="description" content="K-Attivo, DJ and producer from Turin. New single Make It Real is out now. EP ELEKTROMUSIQUE out on Krystal Records. Listen on Spotify.">
 <link rel="canonical" href="https://k-attivo.github.io/">
 <meta name="theme-color" content="#08090b">
-<meta property="og:title" content="K-Attivo — ELEKTROMUSIQUE EP">
+<meta property="og:title" content="K-Attivo — Make It Real, out now">
 <meta property="og:description" content="In 2013 it was a radio show. Now it's an EP. Out now on Krystal Records. New single: Make It Real, out now.">
-<meta property="og:image" content="https://k-attivo.github.io/img/og.jpg">
+<meta property="og:image" content="https://k-attivo.github.io/img/og-mir.jpg">
 <meta property="og:url" content="https://k-attivo.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://k-attivo.github.io/img/og.jpg">
+<meta name="twitter:image" content="https://k-attivo.github.io/img/og-mir.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"K-Attivo","url":"https://k-attivo.github.io/","image":"https://k-attivo.github.io/img/og.jpg","description":"DJ and producer from Turin, Italy. Electro and synthpop. EP ELEKTROMUSIQUE out now on Krystal Records.","genre":["Electronic","Synthpop","Electro house"],"foundingLocation":"Turin, Italy","sameAs":["https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4","https://www.instagram.com/kappa.attivo/","https://www.tiktok.com/@kappa.attivo","https://www.youtube.com/@K-Attivo","https://soundcloud.com/djk-attivo","https://www.facebook.com/djkattivo","https://x.com/ilkattivo"],"album":{"@type":"MusicAlbum","name":"ELEKTROMUSIQUE","datePublished":"2026-11-27","albumProductionType":"https://schema.org/EPRelease","url":"https://open.spotify.com/album/7kuskVF6VaF9g3CuwsIuQJ"}}</script>
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +22,7 @@
 <style>
 /* Layout: five EP worlds as one wall of loops, wide-set wordmark over it; everything after is quiet and dark. */
 :root{
-  --ink:#08090b; --ink2:#111318; --line:#22252c; --paper:#ecebe6; --dim:#8b8e98; --blue:#8fb2f2;
+  --ink:#08090b; --ink2:#111318; --line:#22252c; --paper:#ecebe6; --dim:#8b8e98; --blue:#8fb2f2; --cu:#c88f68;
   --display:"Syncopate","Arial Black",sans-serif; --body:"Jost",system-ui,sans-serif;
   color-scheme:dark;
 }
@@ -47,7 +47,17 @@ nav ul{display:flex;gap:26px;list-style:none;font:400 .66rem var(--display);lett
 nav ul a{color:var(--dim)} nav ul a:hover{color:var(--paper)}
 @media(max-width:640px){nav ul{gap:14px;font-size:.58rem} nav ul .x{display:none}}
 
-/* hero: the wall */
+/* hero: Make It Real, night sea */
+.sea{position:absolute;inset:0}
+.sea img{width:100%;height:100%;object-fit:cover;object-position:34% 50%;filter:brightness(.85);animation:drift 40s ease-in-out infinite alternate;transform-origin:34% 30%}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.sea img{animation:none}}
+.mir{display:block;width:clamp(120px,19vw,240px);margin-bottom:26px;box-shadow:0 18px 50px rgba(0,0,0,.6);transition:transform .4s}
+.mir:hover{transform:translateY(-4px)}
+.mir img{display:block;width:100%;height:auto}
+.hero .rel-line .t em{color:var(--cu)}
+.hero .btn.solid:hover{background:var(--cu);border-color:var(--cu)}
+/* hero: the wall (old) */
 .hero{position:relative;height:min(100svh,920px);min-height:560px;overflow:hidden;background:var(--ink)}
 .wall{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
 .wall figure{position:relative;overflow:hidden}
@@ -83,11 +93,11 @@ nav ul a{color:var(--dim)} nav ul a:hover{color:var(--paper)}
 /* next: slim band */
 .next{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink2)}
 .next .w{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;padding-block:18px}
-.next img{width:64px;height:64px;object-fit:cover}
+.next img{width:88px;height:88px;object-fit:cover}
 .next .what{flex:1 1 280px;min-width:0}
 .next .what b{display:block;font:700 .95rem var(--display);letter-spacing:.1em;text-transform:uppercase;margin-top:6px}
 .next .what span.d{display:block;color:var(--dim);font-size:.9rem;margin-top:2px}
-.next .what span.d em{font-style:normal;color:var(--blue)}
+.next .what span.d em{font-style:normal;color:var(--cu)}
 .next .btn{padding:12px 18px}
 @media(max-width:700px){.next img{width:52px;height:52px}}
 
@@ -148,7 +158,7 @@ footer small{color:var(--dim);font-size:.78rem}
 <nav id="nav"><div class="w">
   <a class="mark" href="#top">K-ATTIVO</a>
   <ul>
-    <li><a href="#next">New</a></li>
+    <li><a href="#top">New</a></li>
     <li><a href="#listen">EP</a></li>
     <li><a href="#origin">Story</a></li>
     <li class="x"><a href="#releases">Releases</a></li>
@@ -158,30 +168,19 @@ footer small{color:var(--dim);font-size:.78rem}
 </div></nav>
 
 <header class="hero" id="top">
-  <div class="wall" aria-hidden="true">
-    <figure><video src="media/c_LikeAnIllusion.mp4" poster="img/rel/p_LikeAnIllusion.jpg" autoplay muted loop playsinline></video><figcaption><b>04</b>Like an Illusion</figcaption></figure>
-    <figure><video src="media/c_JustAMirage.mp4" poster="img/rel/p_JustAMirage.jpg" autoplay muted loop playsinline></video><figcaption><b>02</b>Just a Mirage</figcaption></figure>
-    <figure><video src="media/c_Musique.mp4" poster="img/rel/p_Musique.jpg" autoplay muted loop playsinline></video><figcaption><b>01</b>Musique</figcaption></figure>
-    <figure><video src="media/c_DeepStrangers.mp4" poster="img/rel/p_DeepStrangers.jpg" autoplay muted loop playsinline></video><figcaption><b>05</b>Deep Strangers</figcaption></figure>
-    <figure><video src="media/c_IAmReborn.mp4" poster="img/rel/p_IAmReborn.jpg" autoplay muted loop playsinline></video><figcaption><b>03</b>I am Reborn</figcaption></figure>
-  </div>
+  <div class="sea" aria-hidden="true"><img src="img/mir-sky.jpg" alt="" width="2400" height="1029"></div>
   <div class="over"><div class="w">
+    <a class="mir" href="https://open.spotify.com/album/4339tZrolPE6sGLRC0LJ9b" target="_blank" rel="noopener"><img src="img/rel/make-it-real.jpg" alt="Make It Real cover" width="800" height="800"></a>
     <div class="word">K-ATTIVO</div>
     <div class="rel-line">
-      <span class="t">Make It Real · <em>Out now</em> · Elektromusique EP</span>
+      <span class="t">Make It Real · <em>Out now</em></span>
       <div class="btns">
-        <a class="btn solid" href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener">Listen to Make It Real</a>
+        <a class="btn solid" href="https://open.spotify.com/album/4339tZrolPE6sGLRC0LJ9b" target="_blank" rel="noopener">Listen on Spotify</a>
         <a class="btn" href="#listen">The EP</a>
       </div>
     </div>
   </div></div>
 </header>
-
-<aside id="next" class="next"><div class="w">
-  <img src="img/rel/make-it-real.jpg" alt="Make It Real cover" width="64" height="64">
-  <div class="what"><span class="label">New single</span><b>Make It Real</b><span class="d"><em id="mir">Out now</em> · next: Kappa Audio Disco</span></div>
-  <a class="btn solid" href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener">Listen on Spotify</a>
-</div></aside>
 
 <section id="listen"><div class="w listen">
   <img class="cover" src="img/elektromusique-ep.webp" alt="ELEKTROMUSIQUE EP cover" width="1000" height="1000">
@@ -227,7 +226,7 @@ footer small{color:var(--dim);font-size:.78rem}
 <section id="releases"><div class="w">
   <div class="head"><h2>Releases</h2><a class="label" href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener">All on Spotify →</a></div>
   <div class="grid">
-    <a href="https://open.spotify.com/artist/4C6z7eaZzhKLg6Se5QxqX4" target="_blank" rel="noopener"><img src="img/rel/make-it-real.jpg" alt="Make It Real cover" loading="lazy"><b>Make It Real</b><span>Single · 2026</span></a>
+    <a href="https://open.spotify.com/album/4339tZrolPE6sGLRC0LJ9b" target="_blank" rel="noopener"><img src="img/rel/make-it-real.jpg" alt="Make It Real cover" loading="lazy"><b>Make It Real</b><span>Single · 2026</span></a>
     <a href="https://open.spotify.com/album/7kuskVF6VaF9g3CuwsIuQJ" target="_blank" rel="noopener"><img src="img/rel/elektromusique.jpg" alt="ELEKTROMUSIQUE EP" loading="lazy"><b>Elektromusique</b><span>EP · 2026</span></a>
     <a href="https://open.spotify.com/album/1E8EtMiYBeCvlejXZArMnm" target="_blank" rel="noopener"><img src="img/rel/once-upon-a-time.jpg" alt="Once Upon a Time cover" loading="lazy"><b>Once Upon a Time</b><span>Single · 2026</span></a>
     <a href="https://open.spotify.com/intl-it/album/0nFigatco0S867KQO0R3rw" target="_blank" rel="noopener"><img src="img/rel/sunrise.jpg" alt="Sunrise cover" loading="lazy"><b>Sunrise</b><span>with Jazzy Trax · 2026</span></a>
@@ -289,9 +288,6 @@ footer small{color:var(--dim);font-size:.78rem}
     if(t<=0){c.innerHTML='<b>Out now</b> on all stores';return}
     var d=Math.floor(t/864e5);c.innerHTML='Out <b>27.11.2026</b> · in '+d+(d===1?' day':' days');setTimeout(tick,3600000)}
   tick();
-  var mi=document.getElementById('mir'),mr=new Date('2026-12-18T00:00:00+01:00').getTime();
-  (function mt(){var t=mr-Date.now();if(t<=0){mi.textContent='Out now';return}
-    var d=Math.ceil(t/864e5);mi.textContent='Friday 18 December 2026 · in '+d+(d===1?' day':' days');setTimeout(mt,3600000)})();
   var cb=document.getElementById('copy');
   cb.addEventListener('click',function(){var el=document.getElementById('bio'),ok=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy bio'},1500)};
     if(navigator.clipboard){navigator.clipboard.writeText(el.value).then(ok,function(){el.select();document.execCommand('copy');ok()})}else{el.select();document.execCommand('copy');ok()}});
